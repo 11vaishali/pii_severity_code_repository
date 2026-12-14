@@ -1,0 +1,13 @@
+{'valid': 42644, 'duplicates': 0, 'n': 42644, 'counts': [579, 3841, 2902, 35322], 'holdout': [116, 768, 580, 7065], 'exact_template_groups': 42546, 'exact_template_overlap_holdout': 25, 'minhash': {'shingle': 3, 'num_perm': 128, 'threshold': 0.7, 'clusters': 41120, 'largest': 204, 'singletons': 40457, 'holdout_records_sharing_cluster_with_working': 381}, 'ura_range': [0.6129032258064516, 1.0], 'ura_median': 0.9701426024955437, 'tokens_median': 20.0}
+finished holdout
+finished cv1
+finished cv2
+finished cv3
+finished cv4
+finished cv5
+finished gcv1
+finished gcv2
+finished gcv3
+finished gcv4
+finished gcv5
+done

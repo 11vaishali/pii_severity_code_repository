@@ -1,0 +1,14 @@
+Per-fold macro F1:
+ model      LR  RF_hybrid  RF_TFIDF
+split                             
+cv1    0.6754     0.5117    0.5220
+cv2    0.6906     0.5075    0.5097
+cv3    0.6919     0.4982    0.5036
+cv4    0.6789     0.4924    0.5040
+cv5    0.6984     0.5215    0.5385
+Folds where LR > RF_hybrid: 5 of 5
+Folds where RF_hybrid > RF_TFIDF: 0 of 5
+macro F1, LR - RF_hybrid: mean 0.1813, 95% bootstrap CI [0.1600, 0.2029]
+macro F1, RF_hybrid - RF_TFIDF: mean -0.0023, 95% bootstrap CI [-0.0142, 0.0075]
+accuracy, RF_hybrid - LR: mean 0.0066, 95% bootstrap CI [-0.0026, 0.0152]
+Exact McNemar (RF_hybrid vs LR accuracy): 797 vs 740 discordant, p = 0.153
